@@ -1,0 +1,1 @@
+Define how the app matches students using their courses, study preferences, and availability.

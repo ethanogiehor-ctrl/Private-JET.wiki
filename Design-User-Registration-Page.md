@@ -1,0 +1,1 @@
+User registration page needs to be outlined properly, reduce tackiness and clutter, make it well organized, spaced out and easy to maneuver.
